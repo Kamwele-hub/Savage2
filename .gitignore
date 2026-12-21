@@ -1,0 +1,21 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+staticfiles/
+
+# Env / Secrets
+.env
+.env.local
+.env.*.local
+
+# OS / Editors
+.DS_Store
+Thumbs.db
